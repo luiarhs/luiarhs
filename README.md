@@ -1,17 +1,17 @@
 <h1 align="center">Hi there 👋, I'm Luis</h1>
 <h3 align="center">A Software Gardener 🌿</h3>
 
-- 🔭 I’m currently working on [Kief](kief.mx)
+- 🔭 I’m currently working on [ChessAMA](chessama.com)
 
 - 🌱 I’m currently learning **Go, Python, AI, and as much as I can...**
 
-- 👯 I’m looking to collaborate on [Elementary](elementary.io)
+- 👯 I’m looking to collaborate on a Open Source Project
 
 - 💬 Ask me about **DevOps, Software Gardening, AI, Chess, MTB and F1**
 
-- 📫 How to reach me **luis@kief.mx**
+- 📫 How to reach me **luis@chessama.com**
 
-- 📄 Know about my experiences [luis.kief.mx](luis.kief.mx)
+- 📄 Know about my experiences [working...](chessama.com)
 
 ---
 
